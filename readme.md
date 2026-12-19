@@ -2,7 +2,7 @@
 
 ![tests](https://github.com/atmdata/pitot/actions/workflows/run-tests.yml/badge.svg)
 ![Code Coverage](https://img.shields.io/codecov/c/github/atmdata/pitot.svg)
-![Checked with mypy](https://img.shields.io/badge/mypy-checked-blue.svg)
+[![ty](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ty/main/assets/badge/v0.json)](https://github.com/astral-sh/ty)
 ![Code style: black](https://img.shields.io/badge/code%20style-black-black.svg)
 ![License](https://img.shields.io/pypi/l/pitot.svg)\
 ![PyPI version](https://img.shields.io/pypi/v/pitot)

@@ -6,7 +6,6 @@
 
     "editor.formatOnSave": true,
     "editor.rulers": [80],
-    "mypy-type-checker.importStrategy": "fromEnvironment",
     "ruff.importStrategy": "fromEnvironment",
 
     "[python]": {
@@ -34,7 +33,7 @@
   "extensions": {
     "recommendations": [
       "ms-python.python",
-      "ms-python.mypy-type-checker",
+      "astral-sh.ty",
       "charliermarsh.ruff"
     ]
   }
