@@ -17,14 +17,12 @@ repos:
       - id: ruff
       - id: ruff-format
         args: [--check]
-  - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v1.18.2
+  - repo: local
     hooks:
-      - id: mypy
-        exclude: ^docs/conf.py
-        additional_dependencies:
-          - impunity
-  - repo: https://github.com/allganize/ty-pre-commit
-    rev: v0.0.17
-    hooks:
-      - id: ty-check
+      # run ty from the project environment, with the version locked in uv.lock
+      - id: ty
+        name: ty
+        entry: uv run ty check src tests
+        language: system
+        types: [python]
+        pass_filenames: false

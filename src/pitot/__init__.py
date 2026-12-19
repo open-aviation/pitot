@@ -10,7 +10,7 @@ from pint import UnitRegistry
 
 warnings.filterwarnings("ignore", message=".*unit of the quantity is strip.*")
 
-ureg = UnitRegistry()
+ureg: UnitRegistry = UnitRegistry()
 Q_ = ureg.Quantity
 
 # PintType.ureg = ureg
